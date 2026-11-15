@@ -29,6 +29,31 @@
 
 ---
 
+## 🔑 Test Login Credentials
+
+Use these demo accounts to explore each panel on the [live site](https://savoria-client-side.vercel.app/login):
+
+| Role | Name | Email | Password |
+|------|------|-------|----------|
+| 🛡️ **Admin** | Owner Admin | `admin@savoria.com` | `Admin@123456` |
+| 📋 **Manager** | Mahmudul Hasan | `manager@savoria.com` | `Manager@123456` |
+| 💵 **Cashier** | Nadia Islam | `cashier@savoria.com` | `Cashier@123456` |
+| 👨‍🍳 **Kitchen** | Chef Rakib | `kitchen@savoria.com` | `Kitchen@123456` |
+| 🤵 **Waiter** | Rahim Uddin | `rahim@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Karim Ali | `karim@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Tarek Mahmud | `tarek@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | John Doe | `john@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Arif Khan | `arif@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Sohel Rana | `sohel@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Farhan Kabir | `farhan@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Hasan Reza | `hasan@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Rashed Iqbal | `rashed@savoria.com` | `Waiter@123456` |
+| 🤵 **Waiter** | Tanvir Hossain | `tanvir@savoria.com` | `Waiter@123456` |
+| 🛵 **Delivery** | Jamal Ahmed | `delivery@savoria.com` | `Delivery@123456` |
+| 👤 **Customer** | Ahmed Hassan | `customer@savoria.com` | `Customer@123456` |
+
+---
+
 ## ⚡ Highlights
 
 | Feature | What it does |
@@ -55,7 +80,7 @@
 | 🧑‍💼 **Manager** | `/dashboard` | Runs daily operations: orders, menu, tables, reservations, inventory, staff (no audit log / admin-only actions) |
 | 💵 **Cashier** | `/dashboard/pos` | POS terminal, collect payments (cash, card, mobile banking, bank transfer), transaction history, cancel orders |
 | 👨‍🍳 **Kitchen** | `/dashboard/kitchen` | Live cooking board, mark orders preparing / ready, served · takeaway · delivery views |
-| 🧑‍🍳 **Waiter** | `/dashboard/tables` | Floor map, claim ready dishes, mark served, confirm table reservations |
+| 🤵 **Waiter** | `/dashboard/tables` | Floor map, claim ready dishes, mark served, confirm table reservations |
 | 🛵 **Delivery** | `/dashboard/delivery` | Pick up, go out for delivery, mark delivered, delivery history |
 | 🙋 **Customer** | `/` | Browse the menu, cart & checkout, track orders, reserve tables, write reviews |
 
