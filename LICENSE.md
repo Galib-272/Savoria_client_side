@@ -2,7 +2,7 @@
 
 ### ✨ Proprietary Software License
 
-<p align="center">   \<strong>Crafted with passion. Protected by ownership.\</strong> </p>
+<p align="center">   <strong>Crafted with passion. Protected by ownership.</strong> </p>
 
 ---
 
