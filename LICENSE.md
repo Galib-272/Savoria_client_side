@@ -2,7 +2,7 @@
 
 ### ✨ Proprietary Software License
 
-\<p align="center">   \<strong>Crafted with passion. Protected by ownership.\</strong> \</p>
+<p align="center">   \<strong>Crafted with passion. Protected by ownership.\</strong> </p>
 
 ---
 
@@ -53,7 +53,7 @@ This project is provided **"AS IS"**, without warranties of any kind, express or
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ❤️ Made with passion by Syed Ahmad Galib
 
@@ -63,4 +63,4 @@ This project is provided **"AS IS"**, without warranties of any kind, express or
 
 © 2026 Syed Ahmad Galib
 
-\</div>
+</div>
