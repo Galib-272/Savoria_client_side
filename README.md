@@ -197,14 +197,30 @@ Every push to `main` redeploys automatically. On the free Render plan the API sl
 
 ## 📄 License
 
-Copyright © 2026 **Savoria**. Built for educational purposes — all designs, schemas and assets are shared under educational distribution guidelines.
+🔒 **Savoria Client Side is proprietary software and is not open-source.**
 
-**Developed with ❤️ by** — *Syed Ahmad Galib*
+**Copyright © 2026 Syed Ahmad Galib. All rights reserved.**
+
+Designed and developed by **Syed Ahmad Galib**.
+
+The frontend source code, UI components, designs, layouts, styling, and documentation are protected by proprietary licensing terms. Viewing and personal evaluation are permitted; copying, modifying, redistributing, or commercially using this project requires prior written permission.
+
+📜 For complete terms and conditions, see the [LICENSE.md](./LICENSE.md) file.
+
+🤝 For permission requests, please visit [GitHub Issues](https://github.com/Galib-272/Savoria_client_side/issues).
 
 ---
 
 <div align="center">
 
-**⭐ If Savoria made you hungry, give it a star!**
+### 🎨 Crafted for an elegant and seamless user experience.
+
+⭐ _If you appreciate the frontend design, don't forget to star this repository!_
+
+<br />
+
+🔒 **PROPRIETARY SOFTWARE · ALL RIGHTS RESERVED**
+
+© 2026 Syed Ahmad Galib
 
 </div>
